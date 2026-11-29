@@ -30,11 +30,7 @@ export function validateCatalog(value: unknown): ICatalog {
 }
 
 function validateServices(services: ICatalog["services"]): void {
-  if (
-    !Array.isArray(services) ||
-    services.length < 1 ||
-    services.length > 99
-  ) {
+  if (!Array.isArray(services) || services.length < 1 || services.length > 99) {
     fail("нужны 1–100 услуг.");
   }
   const ids = new Set<string>();
