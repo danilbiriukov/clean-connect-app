@@ -1,0 +1,10 @@
+title = "Clean Connect secret scanning"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "clean-connect-demo-secret"
+description = "Учебный маркер, у которого нет доступа ни к одной системе"
+regex = '''clean_connect_demo_secret_[0-9a-f]{16}\b'''
+keywords = ["clean_connect_demo_secret_"]
